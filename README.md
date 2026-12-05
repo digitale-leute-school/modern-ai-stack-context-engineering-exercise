@@ -9,8 +9,12 @@ The app is a simple **Team Directory**. Participants will ask a coding agent to 
 
 ## Getting started
 
+Use Node.js 24 LTS (see `.nvmrc`). Supported Node versions are declared in `package.json`.
+
 ```bash
-npm install
+nvm install
+nvm use
+npm ci
 npm run dev
 ```
 
@@ -23,11 +27,15 @@ npm run dev        # start local dev server
 npm run build      # build production app
 npm run lint       # run linting
 npm run typecheck  # run TypeScript checks
+npm test           # run tests in watch mode
+npm run test:run   # run tests once
 ```
 
 ## Exercise
 
 See [`exercise.md`](./exercise.md).
+
+**Current state:** search and department filtering are already implemented. To use the original exercise, prepare a separate starter branch without those features; the current branch is not the unimplemented baseline described in the exercise.
 
 ## Important note
 

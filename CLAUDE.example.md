@@ -16,11 +16,13 @@ The main feature area is `/team`.
 
 ## Important commands
 
-- Install dependencies: `npm install`
+- Select Node.js 24 LTS: `nvm use`
+- Install dependencies: `npm ci`
 - Run dev server: `npm run dev`
 - Build: `npm run build`
 - Lint: `npm run lint`
 - Typecheck: `npm run typecheck`
+- Tests (single run): `npm run test:run`
 
 ## Project structure
 
@@ -71,5 +73,5 @@ When adding search/filtering to the team directory:
 - Inspect relevant files before editing.
 - Propose a short implementation plan before making changes.
 - Make the smallest change that satisfies the task.
-- Run `npm run typecheck` and `npm run lint` after changes when dependencies are installed.
+- Run `npm run typecheck`, `npm run lint`, and `npm run test:run` after changes when dependencies are installed.
 - Explain any assumptions or skipped checks.
